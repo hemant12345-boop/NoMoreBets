@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "834969979221",
+    "project_id": "nomorebets-98475",
+    "storage_bucket": "nomorebets-98475.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:834969979221:android:b673f5d0c8fe6efeed07dc",
+        "android_client_info": {
+          "package_name": "com.nomorebets.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC0b57BSjhSnS_BYqbUN6-eUXpLzurxU9I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
